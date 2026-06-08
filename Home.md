@@ -19,7 +19,7 @@ Use the links below to explore the project's documentation:
 * **[Machine Learning Specifications](Machine-Learning-Specifications)**: Network types (RNN/GRU/FF), hyperparameter configurations, multivariate predictions, ensembles, and research extensions (Tasks C.4 to C.7).
 
 ### 📝 Academic Deliverables
-* **[Weekly Reports Hub](Weekly-Reports)**: Index of all weekly reports submitted for grading.
+* **[Weekly Reports Hub](Weekly-Reports-Hub)**: Index of all weekly reports submitted for grading.
 * **[Task C.1 Submission Report](Task-C1-Report)**: Setup verification, baseline (v0.1) vs reference (P1) comparison, and analysis of the P1 MAE scaling bug.
 
 ---
