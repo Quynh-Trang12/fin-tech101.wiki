@@ -11,7 +11,7 @@ This wiki contains comprehensive documentation on system design, data pipelines,
 Use the links below to explore the project's documentation:
 
 ### ⚙️ Core Setup & Design
-* **[Environment Setup](Environment-Setup.md)**: Virtual environment creation, package configurations, and API rate-limiting workarounds.
+* **[Environment Setup](Environment-Setup)**: Virtual environment creation, package configurations, and API rate-limiting workarounds.
 * **[System Architecture](System-Architecture.md)**: Structural design, data pipeline flows, and LSTM network topology.
 
 ### 📊 Technical Specifications
