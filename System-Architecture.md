@@ -272,7 +272,7 @@ flowchart LR
 
 While the System Architecture page provides a high-level view of how FinTech101 is organised, the following Wiki pages explore individual aspects of the project in greater detail.
 
-- **Experimental Pipeline** — Explains how datasets, models, experiments, and evaluation results are produced throughout the machine learning workflow.
-- **Repository Structure** — Describes the purpose and organisation of each directory and source module.
-- **Running Individual Components** — Explains how to execute each script independently during development and experimentation.
-- **Environment Setup** — Documents the required software environment, dependencies, and project configuration.
+- **[Experiment Pipeline](https://github.com/Quynh-Trang12/fin-tech101/wiki/Experiment-Pipeline)** — Explains how datasets, models, experiments, and evaluation results are produced throughout the machine learning workflow.
+- **[Repository Structure](https://github.com/Quynh-Trang12/fin-tech101/wiki/Repository-Structure)** — Describes the purpose and organisation of each directory and source module.
+- **[Running Individual Components](https://github.com/Quynh-Trang12/fin-tech101/wiki/Running-Individual-Components)** — Explains how to execute each script independently during development and experimentation.
+- **[Environment Setup](https://github.com/Quynh-Trang12/fin-tech101/wiki/Environment-Setup)** — Documents the required software environment, dependencies, and project configuration.
