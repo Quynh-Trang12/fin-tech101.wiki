@@ -26,5 +26,5 @@ Each report links to its own screenshots folder in the repository, which contain
 
 - **[Home](https://github.com/Quynh-Trang12/fin-tech101/wiki/Home)** — Project background, scope, and objectives.
 - **[Option C Task Mapping](https://github.com/Quynh-Trang12/fin-tech101/wiki/Option-C-Task-Mapping)** — Traceability between task requirements and implementation.
-- **[System Architecture](https://github.com/Quynh-Trang12/fin-tech101/wiki/System-Architecture)** — High-level architecture and module interactions.
+- **[System Architecture](https://github.com/Quynh-Trang12/fin-tech101/wiki/FinTech101-System-Architecture)** — High-level architecture and module interactions.
 - **[Experiment Pipeline](https://github.com/Quynh-Trang12/fin-tech101/wiki/Experiment-Pipeline)** — End-to-end workflow from data acquisition to model evaluation.
