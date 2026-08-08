@@ -1,63 +1,34 @@
 # Welcome to the FinTech101 Project Wiki
 
-Welcome to the documentation wiki for **FinTech101**, a stock price prediction system developed for the course **COS30018 - Intelligent Systems (Option C)**. 
-
-This wiki contains comprehensive documentation on system design, data pipelines, model architectures, environment setup, and weekly performance evaluation reports.
+Welcome to the documentation wiki for **FinTech101**, a stock price prediction system developed for the course **COS30018 - Intelligent Systems**. 
 
 ---
 
-## 🧭 Navigation Portal
+## Project Background
 
-Use the links below to explore the project's documentation:
+FinTech101 is a stock price prediction system built for **COS30018 – Intelligent Systems (Project Option C)**. The project began from a single-file baseline (v0.1) and a reference implementation (P1), and was progressively rebuilt into a modular machine learning framework covering data processing, deep learning forecasting, statistical-deep learning hybrids, and sentiment-based classification.
 
-### ⚙️ Core Setup & Design
-* **[Environment Setup](Environment-Setup)**: Virtual environment creation, package configurations, and API rate-limiting workarounds.
-* **[System Architecture](System-Architecture)**: Structural design, data pipeline flows, and LSTM network topology.
-
-### 📊 Technical Specifications
-* **[Data Processing Specifications](Data-Processing-Specifications)**: Multi-feature preprocessing, data-splitting strategies, and visualizations (Tasks C.2 & C.3).
-* **[Machine Learning Specifications](Machine-Learning-Specifications)**: Network types (RNN/GRU/FF), hyperparameter configurations, multivariate predictions, ensembles, and research extensions (Tasks C.4 to C.7).
-
-### 📝 Academic Deliverables
-* **[Weekly Reports Hub](Weekly-Reports-Hub)**: Index of all weekly reports submitted for grading.
-* **[Task C.1 Submission Report](Task-C1-Report)**: Setup verification, baseline (v0.1) vs reference (P1) comparison, and analysis of the P1 MAE scaling bug.
+The system forecasts the price of Commonwealth Bank of Australia (CBA.AX) using historical market data, and — in its Task C.7 extension — predicts next-day price direction using financial news sentiment in addition to market data.
 
 ---
 
-## 🚀 Quick Start Guide
+## Scope
 
-To get the prediction system running on your local machine:
+This Wiki holds all documentation for the project, as required by Task C.1: architecture references, the experiment pipeline, task-to-implementation traceability, and the weekly reports submitted for each task. Implementation detail that belongs in a single task's report stays in that report; pages here describe the system as a whole.
 
-### 1. Repository Setup
-Clone your repository and navigate to the project directory:
-```powershell
-git clone <your-repo-url>
-cd fin-tech101
-```
+---
 
-### 2. Environment Activation & Installation
-Create and activate a Python 3.12 virtual environment, then install dependencies:
-```powershell
-# Create environment
-py -3.12 -m venv .venv
+## Wiki Pages
 
-# Activate (PowerShell)
-.\.venv\Scripts\Activate.ps1
+| Page | Description |
+| :--- | :---------- |
+| **System Architecture** | High-level architecture, component responsibilities, and architectural decisions |
+| **Experiment Pipeline** | End-to-end workflow from data acquisition to model evaluation, including pipelines that fall outside the standard lifecycle |
+| **Option C Task Mapping** | Traceability between each Option C task and its implementation and outputs |
+| **Weekly Reports** | Index of the Task C.1–C.7 reports documenting weekly progress |
 
-# Install packages
-pip install -r requirements.txt
-```
+---
 
-### 3. Pipeline Verification
-Run baseline `v0.1` and the refactored modular training/testing routines:
-```powershell
-# Run baseline univariate model
-python src/v0.1/stock_prediction.py
+## Where to Start
 
-# Train refactored modular multivariate model
-python src/train.py
-
-# Evaluate test metrics and run trading simulation
-python src/test.py
-```
-Outputs, prediction charts, and saved model weights are located in the `results/` and `csv-results/` directories.
+Read **System Architecture** first for a high-level view of how the project's components fit together, then **Experiment Pipeline** for how an individual experiment runs end to end. Use **Option C Task Mapping** to trace a specific task requirement to its implementation, and **Weekly Reports** for the detailed progress and findings behind each task.
