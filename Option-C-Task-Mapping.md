@@ -29,6 +29,6 @@ Each task's detailed implementation notes, screenshots, and evaluation discussio
 ## Continue Exploring
 
 - **[Home](https://github.com/Quynh-Trang12/fin-tech101/wiki/Home)** — Project background, scope, and objectives.
-- **[System Architecture](https://github.com/Quynh-Trang12/fin-tech101/wiki/System-Architecture)** — High-level architecture and module interactions.
+- **[System Architecture](https://github.com/Quynh-Trang12/fin-tech101/wiki/FinTech101-System-Architecture)** — High-level architecture and module interactions.
 - **[Experiment Pipeline](https://github.com/Quynh-Trang12/fin-tech101/wiki/Experiment-Pipeline)** — End-to-end workflow from data acquisition to model evaluation.
 - **[Weekly Reports](https://github.com/Quynh-Trang12/fin-tech101/wiki/Weekly-Reports)** — Archived reports for Tasks C.1–C.7 documenting weekly progress.
