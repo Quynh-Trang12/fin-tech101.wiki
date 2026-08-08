@@ -186,7 +186,7 @@ Two experiments reuse individual pipeline components but do not follow the stand
 
 The Experiment Pipeline page describes how machine learning experiments are executed. The following Wiki pages provide additional details about the project architecture, implementation, and evaluation workflow.
 
-- **[System Architecture](https://github.com/Quynh-Trang12/fin-tech101/wiki/System-Architecture)** — Understand how the project's components interact to support the experiment pipeline.
+- **[System Architecture](https://github.com/Quynh-Trang12/fin-tech101/wiki/FinTech101-System-Architecture)** — Understand how the project's components interact to support the experiment pipeline.
 - **[Repository Structure](https://github.com/Quynh-Trang12/fin-tech101/wiki/Repository-Structure)** — Explore the responsibilities of each directory and source module.
 - **[Running Individual Components](https://github.com/Quynh-Trang12/fin-tech101/wiki/Running-Individual-Components)** — Learn how to execute individual scripts and experiment workflows.
 - **[Evaluation Metrics](https://github.com/Quynh-Trang12/fin-tech101/wiki/Evaluation-Metrics)** — Understand the metrics used to assess model performance and compare experimental results.
