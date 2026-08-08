@@ -139,7 +139,7 @@ The sweep scripts run repeated model comparisons using shared training and evalu
 - Stores C.5 multivariate and multi-step forecasting configurations.
 - Stores C.7 news source settings, including the GDELT query and FinBERT model parameters.
 
-### Statistical-DL Hybrid Forecasting
+### Statistical Deep-Learning Hybrid Forecasting
 
 `run_c6.py` tests whether a residual deep learning model can improve on a statistical ARIMA baseline for univariate price forecasting.
 
