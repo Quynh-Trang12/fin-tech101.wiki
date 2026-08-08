@@ -71,4 +71,4 @@ The same principle carries forward through the rest of the project: every task f
 - **[Home](https://github.com/Quynh-Trang12/fin-tech101/wiki/Home)** — Project background, scope, and objectives.
 - **[Repository Structure](https://github.com/Quynh-Trang12/fin-tech101/wiki/Repository-Structure)** — Responsibilities of each project directory and source module.
 - **[Running Individual Components](https://github.com/Quynh-Trang12/fin-tech101/wiki/Running-Individual-Components)** — Usage guide for each executable script.
-- **[System Architecture](https://github.com/Quynh-Trang12/fin-tech101/wiki/System-Architecture)** — High-level architecture and module interactions.
+- **[System Architecture](https://github.com/Quynh-Trang12/fin-tech101/wiki/FinTech101-System-Architecture)** — High-level architecture and module interactions.
