@@ -1,5 +1,3 @@
-# Experiment Pipeline
-
 ## Purpose
 
 FinTech101 uses a single experiment pipeline to run different model configurations through the same data preparation, model training, inference, and model evaluation workflow. This makes experimental results easier to compare because dataset settings, preprocessing steps, trained model weights, prediction outputs, and evaluation metrics are produced through a consistent execution process.
