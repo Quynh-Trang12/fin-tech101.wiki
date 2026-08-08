@@ -1,5 +1,3 @@
-# FinTech101 System Architecture
-
 ## Purpose 
 FinTech101 is designed to support the progressive implementation of Project Option C through a single, reusable stock forecasting architecture rather than separate implementations for individual tasks. The architecture has three primary objectives: 
 
