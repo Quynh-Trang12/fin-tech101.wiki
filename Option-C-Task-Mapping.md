@@ -1,5 +1,3 @@
-# Option C Task Mapping
-
 ## Purpose
 
 This page traces each Project Option C task requirement to its primary implementation in the repository and the outputs that demonstrate it was completed. It is the reference point for checking that every graded task has corresponding code and evidence.
