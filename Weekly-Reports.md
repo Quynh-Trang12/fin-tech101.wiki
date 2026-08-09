@@ -10,13 +10,13 @@ Each report documents the objective, implementation approach, and outcome of its
 
 | Task | Report | Focus |
 | :--- | :----- | :---- |
-| C.1 | [Task C.1 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/main/reports/task_c1/Task%20C.1%20Report.md) | Environment setup and verification of the provided v0.1 and P1 code bases |
-| C.2 | [Task C.2 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/main/reports/task_c2/Task%20C.2%20Report.md) | Multi-feature data loading, train/test splitting, and local data caching |
-| C.3 | [Task C.3 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/main/reports/task_c3/Task%20C.3%20Report.md) | Candlestick and boxplot visualisation of market data |
-| C.4 | [Task C.4 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/main/reports/task_c4/Task%20C.4%20Report.md) | Configurable deep learning models and hyperparameter experiments |
-| C.5 | [Task C.5 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/main/reports/task_c5/Task%20C.5%20Report.md) | Multivariate and multistep forecasting |
-| C.6 | [Task C.6 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/main/reports/task_c6/Task%20C.6%20Report.md) | Statistical and residual deep learning hybrid forecasting |
-| C.7 | [Task C.7 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/main/reports/task_c7/Task%20C.7%20Report.md) | News sentiment-based price direction classification extension |
+| C.1 | [Task C.1 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/docs/add-wiki/reports/task_c1/Task%20C.1%20Report.md) | Environment setup and verification of the provided v0.1 and P1 code bases |
+| C.2 | [Task C.2 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/docs/add-wiki/reports/task_c2/Task%20C.2%20Report.md) | Multi-feature data loading, train/test splitting, and local data caching |
+| C.3 | [Task C.3 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/docs/add-wiki/reports/task_c3/Task%20C.3%20Report.md) | Candlestick and boxplot visualisation of market data |
+| C.4 | [Task C.4 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/docs/add-wiki/reports/task_c4/Task%20C.4%20Report.md) | Configurable deep learning models and hyperparameter experiments |
+| C.5 | [Task C.5 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/docs/add-wiki/reports/task_c5/Task%20C.5%20Report.md) | Multivariate and multistep forecasting |
+| C.6 | [Task C.6 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/docs/add-wiki/reports/task_c6/Task%20C.6%20Report.md) | Statistical and residual deep learning hybrid forecasting |
+| C.7 | [Task C.7 Report](https://github.com/Quynh-Trang12/fin-tech101/blob/docs/add-wiki/reports/task_c7/Task%20C.7%20Report.md) | News sentiment-based price direction classification extension |
 
 Each report links to its own screenshots folder in the repository, which contains terminal output and generated artefacts captured at the time the task was completed.
 
